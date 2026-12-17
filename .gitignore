@@ -1,0 +1,41 @@
+# venv etc
+.venv/
+.pytest_cache/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Environment variables / API keys
+.env
+.env.*
+
+# outputs
+outputs/figures/*
+!outputs/figures/fig5_1_strategy_equity_curve.png
+!outputs/figures/leaps_tax_drag.png
+!outputs/figures/gtt_leaps_comparison_nav.png
+analyses/
+docs/
+
+scripts/*
+
+# code-cov
+.coverage
+coverage.xml
+htmlcov/
+
+# build artifacts
+dist/
+build/
+.mypy_cache/
+.ruff_cache/
+*.log
+
+# claude
+.claude/settings.local.json
+.claude/*.log
+.claude/worktrees
+
+# mutants
+.mutmut-cache
